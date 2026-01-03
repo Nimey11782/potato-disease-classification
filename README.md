@@ -27,7 +27,7 @@ An end-to-end Machine Learning web application that classifies potato leaf disea
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/Nimey1782/potato-disease-classification.git
+git clone https://github.com/Nimey11782/potato-disease-classification.git
 cd potato-disease-classification
 ```
 ### 2. Install dependencies
