@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Potato Disease Detection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🥔 Potato Disease Classification</h1>
+
+    <input type="file" id="imageInput" accept="image/*" onchange="showPreview()">
+    <br><br>
+
+    <img id="preview" />
+
+
+    <button onclick="predict()">Predict</button>
+
+    <p id="result"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
