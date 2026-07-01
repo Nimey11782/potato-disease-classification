@@ -29,7 +29,23 @@ A CNN was trained using **transfer learning**: a MobileNetV2 backbone (pretraine
 
 The Healthy class shows lower precision despite strong recall — most likely due to class imbalance in the validation set (30 samples vs. 200 for each disease class), where a small number of misclassified Late Blight leaves disproportionately affect this minority class's precision.
 
-Confusion matrix and accuracy/loss curves over training are available in [`training.ipynb`](./training.ipynb).
+## Training Performance
+
+The model converged quickly with minimal overfitting. Training and validation accuracy remained closely aligned while validation loss steadily decreased.
+
+<p align="center">
+  <img src="ss/training_curves.png" width="850">
+</p>
+
+---
+
+## Confusion Matrix
+
+The confusion matrix shows that the model correctly classifies the vast majority of samples. Most errors occur between **Late Blight** and **Healthy**, likely due to subtle visual similarities and class imbalance.
+
+<p align="center">
+  <img src="ss/confusion_matrix.png" width="650">
+</p>
 
 ## Tech Stack
 
